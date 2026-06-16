@@ -36,7 +36,7 @@ Client agent qui :
 
 ```bash
 # Cloner le repository
-git clone [GITHUB_REPO_URL]
+git clone https://github.com/Soumia191/mcp-agent-rag.git
 cd mcp-agent-rag
 
 # Créer un environnement virtuel
@@ -103,7 +103,7 @@ Question: exit  # Pour quitter
 
 ## 🔗 Repository GitHub
 
-[AJOUTER LE LIEN GITHUB ICI]
+[https://github.com/Soumia191/mcp-agent-rag](https://github.com/Soumia191/mcp-agent-rag)
 
 ## 💡 Cas d'usage
 
